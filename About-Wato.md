@@ -1,3 +1,7 @@
+[About Otsuka](https://aio.co.id) 
+[About Wato](#A-Welcome-to-the-wato-wiki)
+[See Features 3](#B3-Features-3)
+
 
 # A. Welcome to the wato wiki!
 ![](https://github.com/herypurnama/wato/blob/main/petunjuk.png)
