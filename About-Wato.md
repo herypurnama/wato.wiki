@@ -1,5 +1,6 @@
 
 # A. Welcome to the wato wiki!
+![](https://github.com/herypurnama/wato/blob/main/petunjuk.png)
 
 # B. Features
 ## B.1 Features 1
